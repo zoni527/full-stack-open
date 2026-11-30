@@ -23,6 +23,7 @@ const BlogForm = ({ createBlog }) => {
             <input
               type="text"
               value={title}
+              placeholder="enter title here"
               onChange={({ target }) => setTitle(target.value)}
             />
           </label>
@@ -32,6 +33,7 @@ const BlogForm = ({ createBlog }) => {
             <input
               type="text"
               value={author}
+              placeholder="enter author here"
               onChange={({ target }) => setAuthor(target.value)}
             />
           </label>
@@ -41,6 +43,7 @@ const BlogForm = ({ createBlog }) => {
             <input
               type="text"
               value={url}
+              placeholder="enter url here"
               onChange={({ target }) => setUrl(target.value)}
             />
           </label>
